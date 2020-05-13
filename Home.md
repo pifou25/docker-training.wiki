@@ -4,6 +4,9 @@ Welcome to the docker-training wiki!
 
 ## Container
 
+### Volumes
+### Réseaux
+
 ## Image
 
 ## Docker Hub
