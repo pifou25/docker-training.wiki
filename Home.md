@@ -1,0 +1,14 @@
+Welcome to the docker-training wiki!
+
+# Docker sheat code
+
+## Container
+
+## Compose
+
+...
+
+ceci pour inspecter tous les containers, trouver leur nom & adresse IP respectifs:
+```
+docker ps -q | xargs -n 1 docker inspect --format '{{ .Name }} {{range .NetworkSettings.Networks}} {{.IPAddress}}{{end}}' | sed 's#^/##';
+```
