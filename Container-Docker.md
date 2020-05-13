@@ -26,3 +26,26 @@ mapping des ports
 
 inspecter le container
 `docker inspect <container_id>`
+
+attacher à un container 
+`docker attach <container_id>`
+
+copier des fichiers entre hôte / container
+`docker cp <hostpath> <container:path>`
+
+`docker cp <source> <destination>`
+
+exporter le container en archive tar
+`docker export <container> <args>`
+
+lancer une commande shell dans un container
+`docker exec <container> <args>`
+
+ouvrir un terminal:
+`docker exec <container> -ti /bin/bash`
+
+attendre
+`docker wait <container>`
+
+commiter un contener dans une image
+`docker commit <container> <image>`
