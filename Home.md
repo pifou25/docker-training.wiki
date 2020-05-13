@@ -4,6 +4,10 @@ Welcome to the docker-training wiki!
 
 ## Container
 
+## Image
+
+## Docker Hub
+
 ## Compose
 
 ...
